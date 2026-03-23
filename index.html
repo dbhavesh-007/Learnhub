@@ -1,0 +1,128 @@
+<!-- ========================== index.html ========================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnHub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">LearnHub</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#details">Details</a>
+    <a href="#auth">Register</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section home">
+  <h2>Upgrade Your Skills</h2>
+  <p>Learn modern technologies with expert instructors.</p>
+  <img src="banner.jpg" alt="banner">
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="section">
+  <h2>Our Courses</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Instructor: Rahul</p>
+      <p>Price: ₹999</p>
+      <p>⭐⭐⭐⭐</p>
+    </div>
+
+    <div class="card">
+      <h3>Python Programming</h3>
+      <p>Instructor: Sneha</p>
+      <p>Price: ₹799</p>
+      <p>⭐⭐⭐⭐⭐</p>
+    </div>
+
+    <div class="card">
+      <h3>Data Science</h3>
+      <p>Instructor: Arjun</p>
+      <p>Price: ₹1499</p>
+      <p>⭐⭐⭐⭐⭐</p>
+    </div>
+  </div>
+</section>
+
+<!-- COURSE DETAILS -->
+<section id="details" class="section">
+  <h2>Course Details</h2>
+  <p><strong>Description:</strong> Complete full-stack development course.</p>
+  <p><strong>Instructor:</strong> Rahul (5+ years experience)</p>
+  <p><strong>Curriculum:</strong></p>
+  <ul>
+    <li>HTML, CSS, JavaScript</li>
+    <li>React Basics</li>
+    <li>Backend (Node.js)</li>
+  </ul>
+  <p><strong>Duration:</strong> 3 Months</p>
+  <button class="btn">Enroll Now</button>
+</section>
+
+<!-- REGISTER / LOGIN -->
+<section id="auth" class="section">
+  <h2>Register</h2>
+  <form onsubmit="return validateForm()" class="form">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <input type="password" id="confirm" placeholder="Confirm Password" required>
+    <button type="submit" class="btn">Submit</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p><strong>Address:</strong> Hyderabad, India</p>
+  <p><strong>Email:</strong> support@learnhub.com</p>
+  <p><strong>Phone:</strong> 9876543210</p>
+
+  <form class="form">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section>
+
+<script>
+function validateForm(){
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let pass = document.getElementById("password").value;
+  let confirm = document.getElementById("confirm").value;
+
+  if(name.length < 3){
+    alert("Name must be at least 3 characters");
+    return false;
+  }
+
+  if(pass.length < 6){
+    alert("Password must be at least 6 characters");
+    return false;
+  }
+
+  if(pass !== confirm){
+    alert("Passwords do not match");
+    return false;
+  }
+
+  alert("Registration Successful");
+  return true;
+}
+</script>
+
+</body>
+</html>
+
